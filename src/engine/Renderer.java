@@ -72,7 +72,7 @@ public class Renderer {
         float aspectRatio = (float) Display.getWidth() / (float) Display.getHeight();
 
         // Calculate scale factors for x and y axes
-        float y_scale = (float) ((1f / Math.tan(Math.toRadians(FOV / 2f))) * aspectRatio);
+        float y_scale = (float) (1f / Math.tan(Math.toRadians(FOV / 2f)));
         float x_scale = y_scale / aspectRatio;
 
         // Calculate frustum length
